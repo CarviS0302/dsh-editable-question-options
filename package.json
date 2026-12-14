@@ -1,6 +1,6 @@
 {
   "name": "dsh-editable-question-options",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Edit ask_user_question option cards before answering: select the closest option, adjust its label and details in place, and submit the original choice together with your revision.",
   "license": "MIT",
   "author": "CarviS0302",
